@@ -10,7 +10,7 @@
 
 ---
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Anonymous+Pro&size=25&duration=4500&pause=45&color=3EF731&multiline=true&width=1000&height=200&lines=S0ulx3%40localhost%3A~%24+grep+-r+%22knowledge%22+%2Fbrain;S0ulx3%40localhost%3A~%24+find+.+-name+%22vulnerability%22;S0ulx3%40localhost%3A~%24+.%2Flearn_security.sh+--mode+%22autodidact%22;%5B%2B%5D+Progress%3A+%5B%23%23%23%23%23%23%23%23%23%23%5D+100%25+(Never+enough))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Anonymous+Pro&size=25&duration=4500&pause=45&color=3EF731&multiline=true&width=1000&height=200&lines=S0ulx3%40localhost%3A~%24+grep+-r+%22knowledge%22+%2Fbrain;S0ulx3%40localhost%3A~%24+find+/+-name+%22vulnerability%22;S0ulx3%40localhost%3A~%24+.%2Flearn_security.sh+--mode+%22autodidact%22;%5B%2B%5D+Progress%3A+%5B%23%23%23%23%23%23%23%23%23%23%5D+100%25+(Never+enough))](https://git.io/typing-svg)
 
 ---
 ## Un poco sobre mi  <img src="https://www.gifsanimados.org/data/media/1645/saludar-con-la-mano-imagen-animada-0022.gif" width ="35">
