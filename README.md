@@ -22,7 +22,7 @@
 - ✍️ Soy un desarrollador **autodidacta** con base en la terminal.
 -  Me apasiona la **automatización** y crear herramientas que me faciliten la vida (y la de los demás).
 -  Actualmente profundizando en **Ciberseguridad** y entornos Linux.
-- 🤔 Mi filosofía: *"Si lo vas a hacer más de dos veces, automatízalo"*.
+- 🤔 Mi filosofía: *"Si puedes imaginarlo, puedes crearlo"*.
 
 ---
 # <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> Habilidades
